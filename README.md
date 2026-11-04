@@ -158,7 +158,7 @@ brew update
 ```
 
 ```bash
-brew install --cask obs slack dropbox sourcetree postman alfred orbstack setapp jetbrains-toolbox tunnelblick discord figma mongodb-compass redisinsight visual-studio-code@insiders dbeaver-community claude codex raycast claude-code vlc visual-studio-code lm-studio chatgpt lens tailscale-app jump-desktop-connect
+brew install --cask obs slack dropbox sourcetree alfred orbstack setapp jetbrains-toolbox tunnelblick discord figma mongodb-compass redisinsight visual-studio-code@insiders dbeaver-community claude codex raycast claude-code vlc visual-studio-code lm-studio chatgpt lens tailscale-app jump-desktop-connect
 ```
 
 ```bash
