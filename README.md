@@ -57,18 +57,6 @@ zmodule ohmyzsh/ohmyzsh -f 'plugins/z' -s 'plugins/z/z.plugin.zsh'
 mkdir .ssh
 ```
 
-## (optional) create new rsa ssh key
-
-```bash
-ssh-keygen -t rsa -b 4096 -C "abc@xyz.com"
-```
-
-```bash
-pbcopy < ~/.ssh/id_rsa.pub
-```
-
-- create new vault to 1password
-
 ## (optional) create new ed25519 ssh key
 
 ```bash
