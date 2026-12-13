@@ -15,7 +15,7 @@ brew update
 ```
 
 ```bash
-brew install --cask google-chrome 1password font-fira-code
+brew install --cask google-chrome 1password
 ```
 
 ```bash
@@ -146,7 +146,7 @@ brew update
 ```
 
 ```bash
-brew install --cask obs slack dropbox sourcetree alfred orbstack setapp jetbrains-toolbox tunnelblick discord figma mongodb-compass redisinsight visual-studio-code@insiders dbeaver-community claude codex raycast claude-code vlc visual-studio-code lm-studio chatgpt lens tailscale-app jump-desktop-connect ghostty
+brew install --cask obs slack dropbox sourcetree alfred orbstack setapp jetbrains-toolbox tunnelblick discord figma mongodb-compass redisinsight dbeaver-community claude codex claude-code vlc visual-studio-code lm-studio chatgpt lens tailscale-app jump-desktop-connect
 ```
 
 ```bash
@@ -259,18 +259,18 @@ sudo /usr/sbin/sshd -T | grep -Ei 'pubkeyauthentication|passwordauthentication|k
 
 ```text
 [user]
-	name = Vincent Huang
-	email = yfr.huang@hotmail.com
+ name = Vincent Huang
+ email = yfr.huang@hotmail.com
 
 [core]
-	sshCommand = ssh -i ~/.ssh/github_personal_ed25519.pub -o IdentitiesOnly=yes
+ sshCommand = ssh -i ~/.ssh/github_personal_ed25519.pub -o IdentitiesOnly=yes
 ```
 
 ```text
 [user]
-	name = Vincent Huang
-	email = vincent.huang@opennet.tw
+ name = Vincent Huang
+ email = vincent.huang@opennet.tw
 
 [core]
-	sshCommand = ssh -i ~/.ssh/github_opennet_ed25519.pub -o IdentitiesOnly=yes
+ sshCommand = ssh -i ~/.ssh/github_opennet_ed25519.pub -o IdentitiesOnly=yes
 ```
