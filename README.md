@@ -160,7 +160,7 @@ brew update
 ```
 
 ```bash
-brew install cmake awscli jq wrk gh opencc agent-browser eza yt-dlp trash tig
+brew install cmake awscli jq wrk gh eza yt-dlp trash
 ```
 
 ```bash
