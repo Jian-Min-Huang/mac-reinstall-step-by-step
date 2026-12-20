@@ -223,6 +223,7 @@ nvm alias default xxx
 
 - Rex
 - Grok Build
+- Grok Bot
 
 ## AppStore
 
