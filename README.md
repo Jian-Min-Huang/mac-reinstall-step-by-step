@@ -219,6 +219,11 @@ nvm alias default xxx
 
 ## [install uv](https://docs.astral.sh/uv/#installation)
 
+## Install directly via installer (not brew)
+
+- Rex
+- Grok Build
+
 ## AppStore
 
 - line
