@@ -146,7 +146,7 @@ brew update
 ```
 
 ```bash
-brew install --cask obs slack dropbox sourcetree alfred orbstack setapp jetbrains-toolbox tunnelblick discord figma mongodb-compass redisinsight dbeaver-community claude codex claude-code vlc visual-studio-code lm-studio chatgpt lens tailscale-app jump-desktop-connect
+brew install --cask obs slack dropbox sourcetree alfred orbstack setapp jetbrains-toolbox tunnelblick discord figma mongodb-compass redisinsight dbeaver-community codex claude-code vlc visual-studio-code lm-studio chatgpt lens tailscale-app jump-desktop-connect
 ```
 
 ```bash
@@ -160,7 +160,7 @@ brew update
 ```
 
 ```bash
-brew install cmake awscli jq wrk gh eza yt-dlp trash
+brew install cmake awscli jq wrk gh eza yt-dlp trash argocd
 ```
 
 ```bash
